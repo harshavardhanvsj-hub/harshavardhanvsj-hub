@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hey, I'm Harshavardhan S! 👋
 
-<!--
-**harshavardhanvsj-hub/harshavardhanvsj-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Computer Science and Engineering Student
 
-Here are some ideas to get you started:
+🎓 Hindustan Institute of Technology and Science  
+📍 Chennai, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+I'm a Computer Science student beginning my journey in technology and software development.
+
+- 🌱 Currently learning Python.
+- 💡 Interested in Artificial Intelligence and Software Development.
+- 🔍 Exploring Computer Science and emerging technologies.
+- 🎯 Focused on developing programming and problem-solving skills.
+
+## 📚 Current Learning
+
+- Python Programming
+- Computer Science Fundamentals
+- Git and GitHub
+- Web Development
+
+## 🎯 Goals
+
+- Build practical software projects.
+- Develop strong programming fundamentals.
+- Participate in hackathons.
+- Explore internship opportunities.
+
+## 📫 Connect With Me
+
+- Email: harshavardhan.vsj@gmail.com
+- LinkedIn: Add my LinkedIn profile
+
+---
+
+*Learning, building and improving every day.*
