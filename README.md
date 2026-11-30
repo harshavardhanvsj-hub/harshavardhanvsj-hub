@@ -31,9 +31,9 @@ I'm a Computer Science student beginning my journey in technology and software d
 ## 📫 Connect With Me
 
 - Email: harshavardhan.vsj@gmail.com
-- LinkedIn: www.linkedin.com/in/
+- LinkedIn: [www.linkedin.com/in/
 harshavardhan-s-73846a453
-
+](https://www.linkedin.com/in/harshavardhan-s-73846a453/)
 
 ---
 
